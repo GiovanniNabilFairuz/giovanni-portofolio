@@ -28,8 +28,13 @@ const contactMethods = [
   },
   {
     label: "Instagram DM",
+<<<<<<< HEAD
     value: "@giognfaja",
     href: "https://www.instagram.com/giognfaja/",
+=======
+    value: "@gioognf",
+    href: "https://instagram.com/gioognf",
+>>>>>>> b925bc0bd6bf56ac2f337dbb095dd18a38b67fbd
     description: "DM aja langsung, paling sering aktif di sini.",
     bg: "bg-pink",
     textCol: "text-white",
